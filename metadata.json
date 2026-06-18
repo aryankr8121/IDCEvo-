@@ -1,0 +1,6 @@
+{
+  "name": "ECU Stability Telemetry Dashboard",
+  "description": "Automotive infotainment ECU crash log visualizer and triage console with server-side AI root-cause analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
